@@ -12,7 +12,7 @@
 
 ​	效果等同于 config/service/install
 
-- UnInstallService.exe：取消开机自启
+- UninstallService.exe：取消开机自启
 
 ​	效果等同于 config/service/uninstall
 
